@@ -249,6 +249,7 @@ FREQUENCY = 1/(TOTAL TIME)
 
 
 FOR PULSE AT 900
+
 <img width="1920" height="1080" alt="Screenshot (147)" src="https://github.com/user-attachments/assets/5cbe2a42-30b3-4470-b272-fc7835d8ae6a" />
 
 TON = 
